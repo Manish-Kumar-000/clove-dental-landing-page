@@ -1,0 +1,583 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+header {
+    background: #fff;
+    border-bottom: 2px solid #f4a460;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.phone {
+    background: #fff5e9;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 1px solid #d8a15d;
+}
+
+/* MOBILE MENU BUTTON */
+.menu-btn {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.menu-btn span {
+    width: 25px;
+    height: 3px;
+    background: #333;
+}
+
+/* MAIN HERO */
+.hero {
+    width: 100%;
+    height: 620px;
+    display: flex;
+    overflow: hidden;
+}
+
+/* LEFT SIDE */
+.hero-left {
+    width: 67%;
+    height: 100%;
+    position: relative;
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url("../images/clinic-bg.png");
+    background-size: cover;
+    background-position: 60% center;
+    filter: brightness(0.82);
+    z-index: 1;
+}
+
+/* DOCTOR PNG */
+.doctor-img {
+    position: absolute;
+    bottom: 0;
+    right: -40px;
+    height: 620px;
+    z-index: 4;
+    pointer-events: none;
+}
+
+/* WHITE BLUR BOX */
+.hero-text-box {
+    position: absolute;
+    top: 200px;
+    left: 80px;
+    width: 520px;
+    padding: 32px 40px;
+
+    background: rgba(255,255,255,0.55);
+    border-radius: 20px;
+    backdrop-filter: blur(16px);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 5;
+}
+
+.hero-text-box h2 {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.hero-text-box p {
+    font-size: 17px;
+    opacity: 0.9;
+}
+
+/* RIGHT SIDE FORM */
+.hero-right {
+    width: 33%;
+    background: #feefdf;
+    padding: 45px 50px;
+}
+
+.hero-right h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero-right p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* FORM INPUTS */
+.hero-right input {
+    width: 100%;
+    padding: 14px 20px;
+    border-radius: 35px;
+    border: 1px solid #dfc0aa;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+/* CAPTCHA BOX FIX */
+/* CAPTCHA BOX — PERFECT CLOVE STYLE */
+.captcha-box {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.captcha-box input {
+    flex: 1;
+    height: 50px;
+    padding: 0 18px;
+    font-size: 15px;
+
+    border: 1px solid #dfc0aa;
+    border-right: none;
+    border-radius: 30px 0 0 30px;
+}
+
+.checkbox_span {
+    width: 200px;
+    height: 100px;
+    padding: 15px 100px 15px 100px;
+    margin: 20px;
+    background: #4a2a18;
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    border-radius: 0px 0px 30px 30px;
+}
+
+
+/* TERMS */
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+.primary-btn {
+    background: #f28728;
+    color: #fff;
+    padding: 15px 25px;
+    border-radius: 35px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.full-btn {
+    width: 100%;
+}
+
+
+
+
+/* ================= SECTION 2 — TREATMENTS ================= */
+
+.treatments-section {
+    width: 100%;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.section-subtitle {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+
+/* Cards container */
+.treatment-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Each card */
+.treatment-card {
+    width: 420px;
+    background: #fff;
+    border: 1px solid #f0e6dc;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.treatment-img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.treat-content h3 {
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+
+.treat-content p {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.treat-content ul {
+    margin: 10px 0 15px;
+    padding-left: 20px;
+}
+
+.treat-content ul li {
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.price {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.price span {
+    color: #f08c2e;
+}
+
+/* Button */
+.secondary-btn {
+    background: #f08c2e;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 26px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+    .treatment-card {
+        width: 90%;
+    }
+}
+
+/* ================= SECTION 3 — TRANSFORMATIONS ================= */
+
+.transform-section {
+    width: 100%;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.transform-gallery {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.transform-card {
+    text-align: center;
+}
+
+.transform-card img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.transform-card .name {
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.transform-card .city {
+    font-size: 13px;
+    color: #f08c2e;
+}
+
+/* ================= SECTION 4 — WHY CLOVE DENTAL ================= */
+
+.why-section {
+    width: 100%;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.why-wrapper {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+/* LEFT SIDE LIST */
+.why-left {
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.why-point {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #fff;
+    padding: 16px 20px;
+    border-radius: 12px;
+    border: 1px solid #f0e6dc;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+
+.why-icon {
+    background: #f08c2e;
+    color: #fff;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+/* RIGHT SIDE IMAGE */
+.why-right {
+    width: 420px;
+}
+
+.why-img {
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .why-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+    .why-left, .why-right {
+        width: 90%;
+    }
+}
+
+/* ================= SECTION 5 — APPOINTMENT FORM ================= */
+
+.appointment-section {
+    background: #fff8f2;
+    padding: 50px 20px;
+    border-radius: 12px;
+    margin: 40px auto;
+    width: 92%;
+    text-align: center;
+}
+
+.appointment-form {
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* INPUTS */
+.form-input {
+    width: 28%;
+    min-width: 240px;
+    padding: 14px 18px;
+    border-radius: 30px;
+    border: 1px solid #e6cdbf;
+    font-size: 14px;
+}
+
+/* CAPTCHA INPUT */
+.captcha-row {
+    display: flex;
+    width: 28%;
+    min-width: 240px;
+}
+
+.captcha-input {
+    flex: 1;
+    padding: 14px 18px;
+    border-radius: 30px 0 0 30px;
+    border: 1px solid #e6cdbf;
+}
+
+.captcha-box {
+    background: #4b2b19;
+    color: #fff;
+    padding: 14px 20px;
+    width: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 30px 30px 0;
+    font-weight: 600;
+}
+
+/* TERMS */
+.terms-row {
+    width: 100%;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+}
+
+.terms-row a {
+    color: #d67b2e;
+    text-decoration: underline;
+}
+
+/* BUTTON */
+.appointment-btn {
+    background: #f08c2e;
+    color: #fff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    min-width: 240px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .form-input, 
+    .captcha-row {
+        width: 100%;
+    }
+
+    .appointment-btn {
+        width: 100%;
+    }
+
+    .appointment-section {
+        padding: 40px 16px;
+    }
+}
+
+/* SECTION 6 - Safety, Precision & Innovation */
+.safety-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.safety-section h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.safety-section p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* Cards Container */
+.safety-cards {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Each Card */
+.safety-card {
+    width: 320px;
+    height: 360px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+}
+
+/* Dark overlay content box */
+.card-content {
+    background: rgba(10, 10, 10, 0.85);
+    padding: 22px;
+    width: 100%;
+    color: white;
+    border-radius: 12px 12px 0 0;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 16px;
+}
+
+.learn-more {
+    color: #ff9b30;
+    text-decoration: none;
+    font-weight: 600;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    .safety-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
